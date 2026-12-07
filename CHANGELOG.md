@@ -1,8 +1,22 @@
 # Changelog
 
-## 0.0.5-dev
+## 0.0.5
 
-- TODO
+Welcome @FMorschel as a maintainer to the project! 🥳
+
+- **✨ New!**  Implemented `CopyableCrystallisData` mixin with `copyWith` and `tryCopy` support (#33, #25; by @kerberjg & @FMorschel)
+- **✨ New!**  Created a new `crystallis_plugin` package with lint rules for better code quality and validation (#14; by @FMorschel)
+- **✨ New!**  Added rules for detecting and warning about class modifiers (#48, @FMorschel), `hashCode` (#46, @FMorschel), `toString` (#42, @FMorschel), and `equals` generation (#44, @FMorschel)
+- **✨ New!**  Added VSCode extensions (#37, closes #26; by @kerberjg)
+- **🔧 Fixed** class imports and source file handling in the generator (#35; by @kerberjg)
+- **🔧 Fixed** unnecessary serializer imports in generated code
+- **🔧 Fixed** generator options and documentation (#35; by @kerberjg)
+- **🔧 Fixed** analyzer disabled for generated files (#33, closes #10; by @kerberjg)
+- **🔧 Improved** CI pipeline and test infrastructure (#31, #30; by @FMorschel & @kerberjg)
+- **📝 Documentation**: Added documentation for generator and plugin usage (#31, #38; by @FMorschel & @kerberjg)
+- Added `build_runner` mention to README (#38, closes #3; by @kerberjg)
+- Updated analyzer dependency to ^12.0.0 (#36; by @kerberjg)
+- Updated SDK constraints and formatting (#14; by @FMorschel)
 
 ## 0.0.4
 
@@ -16,19 +30,19 @@
 - Improved annotation constraints and error messages for a better developer experience
 - Fixed nullable fields not being supported (#2)
 - Refactored serialization
-    - Fixed JSON incompatibility with some non-String keys
-    - Improved testing
-    - Improved map deserialization (maintains original key/value types instead of (now broken) heuristics)
-    - **🛑 Breaking**: Renamed `@Serializer` to `@Serializable` and added a `Serializer` base abstract class class for better extensibility
-    - Properly implemented codegen for custom serializers via field annotations
+  - Fixed JSON incompatibility with some non-String keys
+  - Improved testing
+  - Improved map deserialization (maintains original key/value types instead of (now broken) heuristics)
+  - **🛑 Breaking**: Renamed `@Serializer` to `@Serializable` and added a `Serializer` base abstract class class for better extensibility
+  - Properly implemented codegen for custom serializers via field annotations
 
 ## 0.0.3
 
 - Implemented serialization!
-    - Per-field `@Serializer` annotation to customize de/serialization
-    - Built-in support for primitive types, lists, maps, and nested Crystallis data classes
-    - `serialize` method to convert to JSON-compatible `Map<String, dynamic>`
-    - Generates a `deserialize` constructor to create instances from `Map<String, dynamic>` (optional, on by default)
+  - Per-field `@Serializer` annotation to customize de/serialization
+  - Built-in support for primitive types, lists, maps, and nested Crystallis data classes
+  - `serialize` method to convert to JSON-compatible `Map<String, dynamic>`
+  - Generates a `deserialize` constructor to create instances from `Map<String, dynamic>` (optional, on by default)
 - Added `copyFrom` method to copy compatible fields between different data classes
 
 ## 0.0.2
