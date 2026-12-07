@@ -1,6 +1,6 @@
 name: copy_methods_example
 description: These are copy methods' integration examples for crystallis_generator.
-version: 0.0.5-dev
+version: 0.0.5
 
 publish_to: none
 

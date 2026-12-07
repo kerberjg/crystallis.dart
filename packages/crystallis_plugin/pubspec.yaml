@@ -1,6 +1,6 @@
 name: crystallis_plugin
 description: A plugin for the Crystallis code generator that provides additional verifications.
-version: 0.0.5-dev
+version: 0.0.5
 repository: https://github.com/kerberjg/crystallis.dart
 license: MPL-2.0
 
@@ -14,7 +14,7 @@ dependencies:
   analyzer: ^12.0.0
   analyzer_plugin: ^0.14.7
   collection: ^1.19.1
-  crystallis_generator: ^0.0.5-dev
+  crystallis_generator: ^0.0.5
   meta: ^1.18.1
   path: ^1.9.0
 
@@ -23,5 +23,5 @@ dev_dependencies:
   lints: ^6.0.0
   test: ^1.25.6
   test_reflective_loader: ^0.4.0
-  crystallis: ^0.0.5-dev
+  crystallis: ^0.0.5
   essential_lints_annotations: ^0.1.4
